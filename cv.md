@@ -55,7 +55,8 @@ description: >-
 
 ## Selected service
 
-- General chair of the XIII Brazilian Congress on Computational Intelligence (CBIC 2017); sponsor co-chair of ACM SIGMOD/PODS 2024 (Santiago de Chile) and 2025 (Berlin).
+- Sponsor co-chair of ACM SIGMOD/PODS 2024 (Santiago de Chile) and 2025 (Berlin).
+- General chair of the XIII Brazilian Congress on Computational Intelligence (CBIC 2017); 
 - Co-organizer of the AI: Modeling Oceans and Climate Change (AIMOCC) workshops at ICLR 2021 and IJCAI-ECAI 2022, and co-editor of their proceedings and of the Journées Scientifiques Inria Chile.
 - Invited tutorials at GECCO (2018, 2021) and IEEE CEC (2015, 2017); participant of the Dagstuhl Seminars on multiobjective optimization (2009, 2015).
 - Program committee member for GECCO, IEEE CEC, IBERAMIA, IWANN, FLAIRS, EVOLVE, and others.
