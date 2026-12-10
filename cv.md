@@ -11,26 +11,32 @@ description: >-
 
 ## Positions
 
-<span data-geo-hide="FR,CL"> -  **Chief Science Officer**, [Docugami](https://www.docugami.com/), Seattle, USA, 2018-present.</span>
-- **Scientific Director**, [Inria Chile Research Center](https://inria.cl), Inria, French National Research Institute on Digital Science and Technology. Paris, France / Santiago de Chile, Chile, 2019–present.
-- **Adjunct Professor**, PhD Program on Astrophysics, [Institute of Astrophysical Studies](https://astronomia.udp.cl/), Universidad Diego Portales — Santiago de Chile, Chile, 2022–present.
+<ul>
+<span data-geo-hide="FR,CL">
+<li><strong>Chief Science Officer</strong>, <a href="https://www.docugami.com/"><i>Docugami</i></a> — Seattle, USA, 2018–present.</li>
+</span>
+<li><strong>Scientific Director</strong>, <a href="https://inria.cl"><i>Inria Chile Research Center</i></a>, <a href="https://inria.fr/"><i>Inria, French National Research Institute on Digital Science and Technology</i></a> — Santiago de Chile, Chile/Paris, France. 2019–present.</li>
+<li><strong>Adjunct Professor</strong>, <i>PhD Program on Astrophysics</i>, <a href="https://astronomia.udp.cl/"><i>Institute of Astrophysical Studies</i></a>, <a href="https://www.udp.cl/"><i>Universidad Diego Portales</i></a> — Santiago de Chile, Chile. 2022–present.</li>
+</ul>
 
 ### Past roles
 
-- **Associate Researcher**, [Team Tackling the Underspecified (TAU)](https://www.inria.fr/en/tau), Inria & Université de Paris-Saclay — Saclay, France, 2015–2018.
-- **Professor (tenured)**, Institute of Computing, Universidade Federal Fluminense — Rio de Janeiro, Brazil, 2015–2019. Co-head of the Group of Research in Intelligence and Optimization (RIO Group); chair of the IEEE CIS Rio de Janeiro Chapter.
-- **CNPq Young Talent of Science Fellow**, Laboratory of Adaptive Intelligence and Robotics (LIRA), Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio) — Brazil, 2013–2015.
-- **Senior Research Fellow**, Active Documentation and Intelligent Design Laboratory (ADDLabs), Universidade Federal Fluminense — Rio de Janeiro, Brazil, 2012–2015.
-- **Postdoctoral Research Fellow**, Group of Artificial Intelligence, Fakultät für Informatik, Technische Universität Dortmund — Germany, 2012.
-- **Head Scientist**, Innology Ventures ([opinator.com](https://www.opinator.com)) — Madrid, Spain, 2012–2013.
-- **Assistant Professor**, Department of Informatics, [Universidad Carlos III de Madrid](https://www.uc3m.es/) — Madrid, Spain, 2007–2012.
+- **Associate Researcher**, [*Team Tackling the Underspecified (TAU)*](https://www.inria.fr/en/tau), [*Inria*](https://www.inria.fr/) and [*Université de Paris-Saclay*](https://www.universite-paris-saclay.fr/) — Saclay, France, 2015–2018.
+- **Professor (tenured)**, [*Institute of Computing*](https://www.ic.uff.br/), [*Universidade Federal Fluminense*](https://www.uff.br/) — Niterói, Brazil, 2015–2019.
+  - Co-head of the Group of Research in Intelligence and Optimization (RIO Group);
+  - Chair of the IEEE CIS Rio de Janeiro Chapter.
+- **CNPq Young Talent of Science Fellow**, [*Laboratory of Adaptive Intelligence and Robotics (LIRA)*](https://www.lira.puc-rio.br/), [*Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio)*](https://www.puc-rio.br/) — Rio de Janeiro, Brazil, 2013–2015.
+- **Senior Research Fellow**, [*Active Documentation and Intelligent Design Laboratory (ADDLabs)*](https://www.addlabs.uff.br/), [*Universidade Federal Fluminense*](https://www.uff.br/) — Niterói, Brazil, 2012–2015.
+- **Postdoctoral Research Fellow**, [*Group of Artificial Intelligence*](https://www.ai.uff.br/), [*Fakultät für Informatik*](https://www.informatik.tu-dortmund.de/), [*Technische Universität Dortmund*](https://www.tu-dortmund.de/) — Germany, 2012.
+- **Head Scientist**, [*Innology Ventures*](https://www.opinator.com/) — Madrid, Spain, 2012–2013.
+- **Assistant Professor**, [*Department of Informatics*](https://www.informatica.uc3m.es/), [*Universidad Carlos III de Madrid*](https://www.uc3m.es/) — Madrid, Spain, 2007–2012.
 
 ## Education
 
-- **Ph.D. in Computer Science and Technology** — [Universidad Carlos III de Madrid](https://www.uc3m.es/), 2011. *Cum Laude with European Mention*
-- **Master in Computer Science and Technology** — Universidad Carlos III de Madrid, 2007.
-- **Predoctoral Fellowship** — Università degli Studi di Udine, Italy, 2001–2002.
-- **B.Sc. in Computer Science** — Universidad de La Habana, Cuba, 1998.
+- **Ph.D. in Computer Science and Technology** — [*Universidad Carlos III de Madrid*](https://www.uc3m.es/), 2011. *Cum Laude with European Mention*
+- **Master in Computer Science and Technology** — [*Universidad Carlos III de Madrid*](https://www.uc3m.es/), 2007.
+- **Predoctoral Fellowship** — [*Università degli Studi di Udine*](https://www.uniud.it/), Italy, 2001–2002.
+- **B.Sc. in Computer Science** — [*Universidad de La Habana*](https://www.uh.cu/), Cuba, 1998.
 
 ## Awards and distinctions
 

@@ -7,8 +7,7 @@ motto: >-
 # pages can override it with a `description:` in their front matter.
 description: >-
   Luis Martí is an AI scientist — Science Director, Chief Science Officer at Docugami, and Adjunct Professor. 
-  He works on System 2 AI, neuro-symbolic
-  reasoning, machine learning, and evolutionary multi-objective optimization.
+  He works on System 2 AI, neuro-symbolic reasoning, machine learning, and evolutionary multi-objective optimization.
 # Tagline: appended to the home page <title> by jekyll-seo-tag.
 tagline: AI/ML Scientist 
 url: "https://lmarti.com"
